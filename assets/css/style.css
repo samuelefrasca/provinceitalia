@@ -352,4 +352,9 @@ footer p {
     .subfooter p {
         margin: 7px;
     }
+
+    .subsubfooter {
+        display: flex;
+        flex-direction: row;
+    }
 }
